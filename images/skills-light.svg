@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 480" width="940" height="480" role="img" aria-label="Skills and the projects that show them. Neural-Vision: Python, PyTorch, FastAPI, Docker, GitHub Actions. SimplyAid: JavaScript, React, Node.js, Express, MongoDB, Forecasting. SkillSkirmish: JavaScript, React, Node.js, Express, MongoDB, WebAssembly, Docker, GitHub Actions. Game-portal: JavaScript, React, Three.js, Node.js, Express, MongoDB. nlpproj: Python, PyTorch, scikit-learn, Transformers, LoRA. DevopsProj: JavaScript, React, Node.js, Express, Docker, GitHub Actions. Jenkins: Java, Jenkins, Docker, GitHub Actions." font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<title>Skills and the projects that show them. Neural-Vision: Python, PyTorch, FastAPI, Docker, GitHub Actions. SimplyAid: JavaScript, React, Node.js, Express, MongoDB, Forecasting. SkillSkirmish: JavaScript, React, Node.js, Express, MongoDB, WebAssembly, Docker, GitHub Actions. Game-portal: JavaScript, React, Three.js, Node.js, Express, MongoDB. nlpproj: Python, PyTorch, scikit-learn, Transformers, LoRA. DevopsProj: JavaScript, React, Node.js, Express, Docker, GitHub Actions. Jenkins: Java, Jenkins, Docker, GitHub Actions.</title>
+<style>
+.flow { stroke-dasharray: 5 95; animation: flow 6s linear infinite; }
+@keyframes flow { from { stroke-dashoffset: 105; } to { stroke-dashoffset: 5; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<text x="208" y="20" font-size="14" fill="#59636e" text-anchor="end">Languages and web</text>
+<text x="470" y="20" font-size="14" fill="#59636e" text-anchor="middle">Where I used it</text>
+<text x="732" y="20" font-size="14" fill="#59636e" text-anchor="start">AI and delivery</text>
+<path d="M558 58 C645.0 58 645.0 58 732 58" fill="none" stroke="#0f766e" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M558 58 C645.0 58 645.0 58 732 58" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-0.1s"/>
+<path d="M558 58 C645.0 58 645.0 107 732 107" fill="none" stroke="#0f766e" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M558 58 C645.0 58 645.0 107 732 107" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-0.4s"/>
+<path d="M558 58 C645.0 58 645.0 304 732 304" fill="none" stroke="#0f766e" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M558 58 C645.0 58 645.0 304 732 304" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-0.7s"/>
+<path d="M558 58 C645.0 58 645.0 354 732 354" fill="none" stroke="#0f766e" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M558 58 C645.0 58 645.0 354 732 354" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-0.9s"/>
+<path d="M558 58 C645.0 58 645.0 403 732 403" fill="none" stroke="#0f766e" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M558 58 C645.0 58 645.0 403 732 403" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-1.2s"/>
+<path d="M382 124 C295.0 124 295.0 58 208 58" fill="none" stroke="#a15c00" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M382 124 C295.0 124 295.0 58 208 58" fill="none" stroke="#a15c00" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-2.5s"/>
+<path d="M382 124 C295.0 124 295.0 124 208 124" fill="none" stroke="#a15c00" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M382 124 C295.0 124 295.0 124 208 124" fill="none" stroke="#a15c00" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-2.8s"/>
+<path d="M382 124 C295.0 124 295.0 255 208 255" fill="none" stroke="#a15c00" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M382 124 C295.0 124 295.0 255 208 255" fill="none" stroke="#a15c00" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-3.1s"/>
+<path d="M382 124 C295.0 124 295.0 321 208 321" fill="none" stroke="#a15c00" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M382 124 C295.0 124 295.0 321 208 321" fill="none" stroke="#a15c00" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-3.3s"/>
+<path d="M558 124 C645.0 124 645.0 255 732 255" fill="none" stroke="#a15c00" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M558 124 C645.0 124 645.0 255 732 255" fill="none" stroke="#a15c00" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-3.6s"/>
+<path d="M382 189 C295.0 189 295.0 58 208 58" fill="none" stroke="#2558c4" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M382 189 C295.0 189 295.0 58 208 58" fill="none" stroke="#2558c4" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-4.9s"/>
+<path d="M382 189 C295.0 189 295.0 124 208 124" fill="none" stroke="#2558c4" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M382 189 C295.0 189 295.0 124 208 124" fill="none" stroke="#2558c4" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-5.2s"/>
+<path d="M382 189 C295.0 189 295.0 255 208 255" fill="none" stroke="#2558c4" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M382 189 C295.0 189 295.0 255 208 255" fill="none" stroke="#2558c4" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-5.5s"/>
+<path d="M382 189 C295.0 189 295.0 321 208 321" fill="none" stroke="#2558c4" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M382 189 C295.0 189 295.0 321 208 321" fill="none" stroke="#2558c4" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-5.7s"/>
+<path d="M382 189 C295.0 189 295.0 386 208 386" fill="none" stroke="#2558c4" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M382 189 C295.0 189 295.0 386 208 386" fill="none" stroke="#2558c4" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-6.0s"/>
+<path d="M558 189 C645.0 189 645.0 354 732 354" fill="none" stroke="#2558c4" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M558 189 C645.0 189 645.0 354 732 354" fill="none" stroke="#2558c4" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-6.2s"/>
+<path d="M558 189 C645.0 189 645.0 403 732 403" fill="none" stroke="#2558c4" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M558 189 C645.0 189 645.0 403 732 403" fill="none" stroke="#2558c4" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-6.5s"/>
+<path d="M382 255 C295.0 255 295.0 58 208 58" fill="none" stroke="#b3245f" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M382 255 C295.0 255 295.0 58 208 58" fill="none" stroke="#b3245f" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-7.8s"/>
+<path d="M382 255 C295.0 255 295.0 124 208 124" fill="none" stroke="#b3245f" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M382 255 C295.0 255 295.0 124 208 124" fill="none" stroke="#b3245f" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-8.1s"/>
+<path d="M382 255 C295.0 255 295.0 189 208 189" fill="none" stroke="#b3245f" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M382 255 C295.0 255 295.0 189 208 189" fill="none" stroke="#b3245f" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-8.4s"/>
+<path d="M382 255 C295.0 255 295.0 255 208 255" fill="none" stroke="#b3245f" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M382 255 C295.0 255 295.0 255 208 255" fill="none" stroke="#b3245f" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-8.6s"/>
+<path d="M382 255 C295.0 255 295.0 321 208 321" fill="none" stroke="#b3245f" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M382 255 C295.0 255 295.0 321 208 321" fill="none" stroke="#b3245f" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-8.9s"/>
+<path d="M558 321 C645.0 321 645.0 58 732 58" fill="none" stroke="#6b3fd4" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M558 321 C645.0 321 645.0 58 732 58" fill="none" stroke="#6b3fd4" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-10.2s"/>
+<path d="M558 321 C645.0 321 645.0 107 732 107" fill="none" stroke="#6b3fd4" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M558 321 C645.0 321 645.0 107 732 107" fill="none" stroke="#6b3fd4" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-10.5s"/>
+<path d="M558 321 C645.0 321 645.0 156 732 156" fill="none" stroke="#6b3fd4" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M558 321 C645.0 321 645.0 156 732 156" fill="none" stroke="#6b3fd4" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-10.8s"/>
+<path d="M558 321 C645.0 321 645.0 206 732 206" fill="none" stroke="#6b3fd4" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M558 321 C645.0 321 645.0 206 732 206" fill="none" stroke="#6b3fd4" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-11.0s"/>
+<path d="M382 386 C295.0 386 295.0 58 208 58" fill="none" stroke="#1a7f37" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M382 386 C295.0 386 295.0 58 208 58" fill="none" stroke="#1a7f37" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-12.4s"/>
+<path d="M382 386 C295.0 386 295.0 124 208 124" fill="none" stroke="#1a7f37" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M382 386 C295.0 386 295.0 124 208 124" fill="none" stroke="#1a7f37" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-12.7s"/>
+<path d="M382 386 C295.0 386 295.0 255 208 255" fill="none" stroke="#1a7f37" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M382 386 C295.0 386 295.0 255 208 255" fill="none" stroke="#1a7f37" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-12.9s"/>
+<path d="M558 386 C645.0 386 645.0 354 732 354" fill="none" stroke="#1a7f37" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M558 386 C645.0 386 645.0 354 732 354" fill="none" stroke="#1a7f37" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-13.2s"/>
+<path d="M558 386 C645.0 386 645.0 403 732 403" fill="none" stroke="#1a7f37" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M558 386 C645.0 386 645.0 403 732 403" fill="none" stroke="#1a7f37" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-13.4s"/>
+<path d="M382 452 C295.0 452 295.0 452 208 452" fill="none" stroke="#c0461f" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M382 452 C295.0 452 295.0 452 208 452" fill="none" stroke="#c0461f" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-14.8s"/>
+<path d="M558 452 C645.0 452 645.0 452 732 452" fill="none" stroke="#c0461f" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M558 452 C645.0 452 645.0 452 732 452" fill="none" stroke="#c0461f" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-15.1s"/>
+<path d="M558 452 C645.0 452 645.0 354 732 354" fill="none" stroke="#c0461f" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M558 452 C645.0 452 645.0 354 732 354" fill="none" stroke="#c0461f" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-15.3s"/>
+<path d="M558 452 C645.0 452 645.0 403 732 403" fill="none" stroke="#c0461f" stroke-width="1.8" stroke-opacity=".55"/>
+<path d="M558 452 C645.0 452 645.0 403 732 403" fill="none" stroke="#c0461f" stroke-width="3" stroke-linecap="round" pathLength="100" class="flow" style="animation-delay:-15.6s"/>
+<rect x="382" y="39" width="176" height="38" rx="8" fill="#f6f8fa" stroke="#0f766e" stroke-width="2"/><text x="470" y="64" font-size="17" font-weight="600" fill="#1f2328" text-anchor="middle">Neural-Vision</text>
+<rect x="382" y="105" width="176" height="38" rx="8" fill="#f6f8fa" stroke="#a15c00" stroke-width="2"/><text x="470" y="130" font-size="17" font-weight="600" fill="#1f2328" text-anchor="middle">SimplyAid</text>
+<rect x="382" y="170" width="176" height="38" rx="8" fill="#f6f8fa" stroke="#2558c4" stroke-width="2"/><text x="470" y="195" font-size="17" font-weight="600" fill="#1f2328" text-anchor="middle">SkillSkirmish</text>
+<rect x="382" y="236" width="176" height="38" rx="8" fill="#f6f8fa" stroke="#b3245f" stroke-width="2"/><text x="470" y="261" font-size="17" font-weight="600" fill="#1f2328" text-anchor="middle">Game-portal</text>
+<rect x="382" y="302" width="176" height="38" rx="8" fill="#f6f8fa" stroke="#6b3fd4" stroke-width="2"/><text x="470" y="327" font-size="17" font-weight="600" fill="#1f2328" text-anchor="middle">nlpproj</text>
+<rect x="382" y="367" width="176" height="38" rx="8" fill="#f6f8fa" stroke="#1a7f37" stroke-width="2"/><text x="470" y="392" font-size="17" font-weight="600" fill="#1f2328" text-anchor="middle">DevopsProj</text>
+<rect x="382" y="433" width="176" height="38" rx="8" fill="#f6f8fa" stroke="#c0461f" stroke-width="2"/><text x="470" y="458" font-size="17" font-weight="600" fill="#1f2328" text-anchor="middle">Jenkins</text>
+<circle cx="208" cy="58" r="7" fill="#1f2328"/><text x="194" y="64" font-size="17" fill="#1f2328" text-anchor="end">JavaScript</text>
+<circle cx="208" cy="124" r="7" fill="#1f2328"/><text x="194" y="130" font-size="17" fill="#1f2328" text-anchor="end">React</text>
+<circle cx="208" cy="189" r="4" fill="#1f2328"/><text x="194" y="195" font-size="17" fill="#1f2328" text-anchor="end">Three.js</text>
+<circle cx="208" cy="255" r="7" fill="#1f2328"/><text x="194" y="261" font-size="17" fill="#1f2328" text-anchor="end">Node.js, Express</text>
+<circle cx="208" cy="321" r="6" fill="#1f2328"/><text x="194" y="327" font-size="17" fill="#1f2328" text-anchor="end">MongoDB</text>
+<circle cx="208" cy="386" r="4" fill="#1f2328"/><text x="194" y="392" font-size="17" fill="#1f2328" text-anchor="end">WebAssembly</text>
+<circle cx="208" cy="452" r="4" fill="#1f2328"/><text x="194" y="458" font-size="17" fill="#1f2328" text-anchor="end">Java</text>
+<circle cx="732" cy="58" r="5" fill="#1f2328"/><text x="746" y="64" font-size="17" fill="#1f2328" text-anchor="start">Python</text>
+<circle cx="732" cy="107" r="5" fill="#1f2328"/><text x="746" y="113" font-size="17" fill="#1f2328" text-anchor="start">PyTorch</text>
+<circle cx="732" cy="156" r="4" fill="#1f2328"/><text x="746" y="162" font-size="17" fill="#1f2328" text-anchor="start">scikit-learn</text>
+<circle cx="732" cy="206" r="4" fill="#1f2328"/><text x="746" y="212" font-size="17" fill="#1f2328" text-anchor="start">Transformers, LoRA</text>
+<circle cx="732" cy="255" r="4" fill="#1f2328"/><text x="746" y="261" font-size="17" fill="#1f2328" text-anchor="start">Forecasting</text>
+<circle cx="732" cy="304" r="4" fill="#1f2328"/><text x="746" y="310" font-size="17" fill="#1f2328" text-anchor="start">FastAPI</text>
+<circle cx="732" cy="354" r="7" fill="#1f2328"/><text x="746" y="360" font-size="17" fill="#1f2328" text-anchor="start">Docker</text>
+<circle cx="732" cy="403" r="7" fill="#1f2328"/><text x="746" y="409" font-size="17" fill="#1f2328" text-anchor="start">GitHub Actions</text>
+<circle cx="732" cy="452" r="4" fill="#1f2328"/><text x="746" y="458" font-size="17" fill="#1f2328" text-anchor="start">Jenkins</text>
+</svg>

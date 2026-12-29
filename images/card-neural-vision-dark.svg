@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 174" width="468" height="174" role="img" aria-label="Neural-Vision: Finds people without a helmet or safety vest, and follows them through a video." font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<title>Neural-Vision: Finds people without a helmet or safety vest, and follows them through a video.</title>
+<style>
+.grow, .tall, .rise, .pop { transform-box: fill-box; }
+.grow { transform-origin: left; animation: grow .8s ease-out backwards; }
+.tall { transform-origin: bottom; animation: tall .6s ease-out backwards; }
+.rise { animation: rise .5s ease-out backwards; }
+.pop { transform-origin: center; animation: pop .4s .8s ease-out backwards; }
+.draw { stroke-dasharray: 100; animation: draw 1.6s ease-out backwards; }
+.blink { animation: blink 3s ease-in-out infinite; }
+.caret { animation: caret 1s steps(2, jump-none) infinite; }
+@keyframes grow { from { transform: scaleX(0); } }
+@keyframes tall { from { transform: scaleY(0); } }
+@keyframes rise { from { transform: translateY(-16px); opacity: 0; } }
+@keyframes pop { from { transform: scale(0); } }
+@keyframes draw { from { stroke-dashoffset: 100; } }
+@keyframes blink { 50% { opacity: .45; } }
+@keyframes caret { from { opacity: 1; } to { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<rect x="1" y="1" width="466" height="172" rx="12" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/>
+<text x="24" y="45" font-size="23" font-weight="700" fill="#ffb454">Neural-Vision</text>
+<text x="24" y="76" font-size="16.5" fill="#9198a1">Finds people without a helmet or</text>
+<text x="24" y="99" font-size="16.5" fill="#9198a1">safety vest, and follows them</text>
+<text x="24" y="122" font-size="16.5" fill="#9198a1">through a video.</text>
+<text x="24" y="153" font-size="14" font-weight="600" fill="#e6edf3">Python · YOLO · OpenCV</text>
+<circle cx="356" cy="78" r="13" fill="#9198a1"/><path d="M333 132v-12a23 23 0 0 1 46 0v12z" fill="#9198a1"/>
+<path d="M339 75a17 17 0 0 1 34 0z" fill="#56d4c0"/>
+<path class="blink" d="M326 60v-14h14M372 46h14v14M386 124v14h-14M340 138h-14v-14" fill="none" stroke="#56d4c0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="420" cy="78" r="13" fill="#9198a1"/><path d="M397 132v-12a23 23 0 0 1 46 0v12z" fill="#9198a1"/>
+<path class="blink" d="M392 60v-14h14M434 46h14v14M448 124v14h-14M406 138h-14v-14" fill="none" stroke="#ffb454" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="420" y="38" font-size="13" font-weight="700" fill="#ffb454" text-anchor="middle">no helmet</text>
+</svg>

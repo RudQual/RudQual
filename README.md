@@ -7,14 +7,14 @@ I'm a B.Tech computer science student in India. I like projects where a wrong an
 
 ## Projects
 
-| | What it does | Worth a look |
-|---|---|---|
-| **[Neural-Vision](https://github.com/RudQual/Neural-Vision)** | Spots people without a helmet or safety vest in photos and video | Matching vests to people, and one alert per person instead of one per frame |
-| **[SimplyAid](https://github.com/RudQual/SimplyAid)** | Keeps workplace first aid kits stocked and compliant | Restock planning with forecasts that are tested on past data |
-| **[SkillSkirmish](https://github.com/PrathamAgarwal1/SkillSkirmish)** | Coding rooms and battles in the browser, built as a team | I worked on the IDE: Docker sandboxes, and C++ compiled in the browser |
-| **[Game-portal](https://github.com/RudQual/Game-portal)** | Logic games in 2D and 3D, plus a coding quiz | One set of rules for all board games, checked with 4,000 random games |
-| **[nlpproj](https://github.com/RudQual/nlpproj)** | Finds out how well models read reviews | Naive Bayes and LoRA from scratch, and how I found a fake 100% score |
-| **[DevopsProj](https://github.com/RudQual/DevopsProj)** | Measures how healthy a GitHub project's builds are | Works with any public repository |
+<p align="center">
+  <a href="https://github.com/RudQual/Viva"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-viva-dark.svg"><img src="images/card-viva-light.svg" width="49%" alt="Viva: An AI interviewer that reads your project. No mark counts without a quote that proves it."></picture></a>
+  <a href="https://github.com/RudQual/Neural-Vision"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-neural-vision-dark.svg"><img src="images/card-neural-vision-light.svg" width="49%" alt="Neural-Vision: Finds people without a helmet or safety vest, and follows them through a video."></picture></a>
+  <a href="https://github.com/RudQual/SimplyAid"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-simplyaid-dark.svg"><img src="images/card-simplyaid-light.svg" width="49%" alt="SimplyAid: Keeps workplace first aid kits stocked and in date, and works out what to order, and when."></picture></a>
+  <a href="https://github.com/PrathamAgarwal1/SkillSkirmish"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-skillskirmish-dark.svg"><img src="images/card-skillskirmish-light.svg" width="49%" alt="SkillSkirmish: Coding rooms and battles, built as a team. My part: the IDE that runs whole projects in the browser."></picture></a>
+  <a href="https://github.com/RudQual/Game-portal"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-game-portal-dark.svg"><img src="images/card-game-portal-light.svg" width="49%" alt="Game-portal: Logic games in 2D and 3D, bots to beat, and a leaderboard that replays every game it's sent."></picture></a>
+  <a href="https://github.com/RudQual/nlpproj"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-nlpproj-dark.svg"><img src="images/card-nlpproj-light.svg" width="49%" alt="nlpproj: Why my 100% score was wrong, and how five models really do on 1,000 unseen reviews."></picture></a>
+</p>
 
 ## Skills, and where to check them
 

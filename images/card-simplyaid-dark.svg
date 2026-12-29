@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 174" width="468" height="174" role="img" aria-label="SimplyAid: Keeps workplace first aid kits stocked and in date, and works out what to order, and when." font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<title>SimplyAid: Keeps workplace first aid kits stocked and in date, and works out what to order, and when.</title>
+<style>
+.grow, .tall, .rise, .pop { transform-box: fill-box; }
+.grow { transform-origin: left; animation: grow .8s ease-out backwards; }
+.tall { transform-origin: bottom; animation: tall .6s ease-out backwards; }
+.rise { animation: rise .5s ease-out backwards; }
+.pop { transform-origin: center; animation: pop .4s .8s ease-out backwards; }
+.draw { stroke-dasharray: 100; animation: draw 1.6s ease-out backwards; }
+.blink { animation: blink 3s ease-in-out infinite; }
+.caret { animation: caret 1s steps(2, jump-none) infinite; }
+@keyframes grow { from { transform: scaleX(0); } }
+@keyframes tall { from { transform: scaleY(0); } }
+@keyframes rise { from { transform: translateY(-16px); opacity: 0; } }
+@keyframes pop { from { transform: scale(0); } }
+@keyframes draw { from { stroke-dashoffset: 100; } }
+@keyframes blink { 50% { opacity: .45; } }
+@keyframes caret { from { opacity: 1; } to { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<rect x="1" y="1" width="466" height="172" rx="12" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/>
+<text x="24" y="45" font-size="23" font-weight="700" fill="#8ab4ff">SimplyAid</text>
+<text x="24" y="76" font-size="16.5" fill="#9198a1">Keeps workplace first aid kits</text>
+<text x="24" y="99" font-size="16.5" fill="#9198a1">stocked and in date, and works out</text>
+<text x="24" y="122" font-size="16.5" fill="#9198a1">what to order, and when.</text>
+<text x="24" y="153" font-size="14" font-weight="600" fill="#e6edf3">React · Node.js · MongoDB</text>
+<path d="M330 40v94h112" fill="none" stroke="#3d444d" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M332 112h108" stroke="#ffb454" stroke-width="2.5" stroke-dasharray="5 5"/>
+<path class="draw" pathLength="100" d="M334 54h13v14h15v15h14v19h13v-48h16v15h14v16h17" fill="none" stroke="#8ab4ff" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<g class="pop"><circle cx="389" cy="36" r="12" fill="#8ab4ff"/><path d="M389 30v12M383 36h12" stroke="#0d1117" stroke-width="3.5" stroke-linecap="round"/></g>
+</svg>

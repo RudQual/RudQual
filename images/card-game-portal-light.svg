@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 174" width="468" height="174" role="img" aria-label="Game-portal: Logic games in 2D and 3D, bots to beat, and a leaderboard that replays every game it&#x27;s sent." font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<title>Game-portal: Logic games in 2D and 3D, bots to beat, and a leaderboard that replays every game it&#x27;s sent.</title>
+<style>
+.grow, .tall, .rise, .pop { transform-box: fill-box; }
+.grow { transform-origin: left; animation: grow .8s ease-out backwards; }
+.tall { transform-origin: bottom; animation: tall .6s ease-out backwards; }
+.rise { animation: rise .5s ease-out backwards; }
+.pop { transform-origin: center; animation: pop .4s .8s ease-out backwards; }
+.draw { stroke-dasharray: 100; animation: draw 1.6s ease-out backwards; }
+.blink { animation: blink 3s ease-in-out infinite; }
+.caret { animation: caret 1s steps(2, jump-none) infinite; }
+@keyframes grow { from { transform: scaleX(0); } }
+@keyframes tall { from { transform: scaleY(0); } }
+@keyframes rise { from { transform: translateY(-16px); opacity: 0; } }
+@keyframes pop { from { transform: scale(0); } }
+@keyframes draw { from { stroke-dashoffset: 100; } }
+@keyframes blink { 50% { opacity: .45; } }
+@keyframes caret { from { opacity: 1; } to { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<rect x="1" y="1" width="466" height="172" rx="12" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/>
+<text x="24" y="45" font-size="23" font-weight="700" fill="#6b3fd4">Game-portal</text>
+<text x="24" y="76" font-size="16.5" fill="#59636e">Logic games in 2D and 3D, bots to</text>
+<text x="24" y="99" font-size="16.5" fill="#59636e">beat, and a leaderboard that</text>
+<text x="24" y="122" font-size="16.5" fill="#59636e">replays every game it&#x27;s sent.</text>
+<text x="24" y="153" font-size="14" font-weight="600" fill="#1f2328">React · Three.js · Node.js</text>
+<g class="rise" style="animation-delay:0.00s"><path d="M368 68l18 10.8v8l-18 -10.8z" fill="#3b2375"/><path d="M404 68l-18 10.8v8l18 -10.8z" fill="#502f9f"/><path d="M386 57.2l18 10.8l-18 10.8l-18 -10.8z" fill="#6b3fd4"/></g>
+<g class="rise" style="animation-delay:0.07s"><path d="M388 68l18 10.8v20l-18 -10.8z" fill="#3b2375"/><path d="M424 68l-18 10.8v20l18 -10.8z" fill="#502f9f"/><path d="M406 57.2l18 10.8l-18 10.8l-18 -10.8z" fill="#6b3fd4"/></g>
+<g class="rise" style="animation-delay:0.14s"><path d="M348 56l18 10.8v32l-18 -10.8z" fill="#3b2375"/><path d="M384 56l-18 10.8v32l18 -10.8z" fill="#502f9f"/><path d="M366 45.2l18 10.8l-18 10.8l-18 -10.8z" fill="#6b3fd4"/></g>
+<g class="rise" style="animation-delay:0.21s"><path d="M408 56l18 10.8v44l-18 -10.8z" fill="#3b2375"/><path d="M444 56l-18 10.8v44l18 -10.8z" fill="#502f9f"/><path d="M426 45.2l18 10.8l-18 10.8l-18 -10.8z" fill="#6b3fd4"/></g>
+<g class="rise" style="animation-delay:0.28s"><path d="M368 88l18 10.8v12l-18 -10.8z" fill="#3b2375"/><path d="M404 88l-18 10.8v12l18 -10.8z" fill="#502f9f"/><path d="M386 77.2l18 10.8l-18 10.8l-18 -10.8z" fill="#6b3fd4"/></g>
+<g class="rise" style="animation-delay:0.35s"><path d="M328 94l18 10.8v6l-18 -10.8z" fill="#3b2375"/><path d="M364 94l-18 10.8v6l18 -10.8z" fill="#502f9f"/><path d="M346 83.2l18 10.8l-18 10.8l-18 -10.8z" fill="#6b3fd4"/></g>
+<g class="rise" style="animation-delay:0.42s"><path d="M388 88l18 10.8v24l-18 -10.8z" fill="#3b2375"/><path d="M424 88l-18 10.8v24l18 -10.8z" fill="#502f9f"/><path d="M406 77.2l18 10.8l-18 10.8l-18 -10.8z" fill="#6b3fd4"/></g>
+<g class="rise" style="animation-delay:0.49s"><path d="M348 96l18 10.8v16l-18 -10.8z" fill="#3b2375"/><path d="M384 96l-18 10.8v16l18 -10.8z" fill="#502f9f"/><path d="M366 85.2l18 10.8l-18 10.8l-18 -10.8z" fill="#6b3fd4"/></g>
+<g class="rise" style="animation-delay:0.56s"><path d="M368 116l18 10.8v8l-18 -10.8z" fill="#3b2375"/><path d="M404 116l-18 10.8v8l18 -10.8z" fill="#502f9f"/><path d="M386 105.2l18 10.8l-18 10.8l-18 -10.8z" fill="#6b3fd4"/></g>
+</svg>

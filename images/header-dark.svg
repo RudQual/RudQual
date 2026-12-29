@@ -24,8 +24,8 @@
 <text x="346" y="228" font-size="28" font-weight="700" fill="#e6edf3" textLength="150" lengthAdjust="spacingAndGlyphs">practical AI</text>
 <g>
 <rect x="332" y="194" width="178" height="50" rx="4" fill="#8ab4ff" fill-opacity=".07" stroke="#8ab4ff" stroke-width="2.5" stroke-dasharray="456" class="box" style="--length:456;animation-delay:1.3s"/>
-<g class="tag" style="animation-delay:1.8s"><rect x="330.75" y="169" width="213" height="25" rx="4" fill="#8ab4ff"/>
-<text x="339" y="186" font-size="14" font-weight="600" fill="#0d1117" textLength="197">PyTorch, YOLO, scikit-learn</text></g>
+<g class="tag" style="animation-delay:1.8s"><rect x="330.75" y="169" width="147" height="25" rx="4" fill="#8ab4ff"/>
+<text x="339" y="186" font-size="14" font-weight="600" fill="#0d1117" textLength="131">PyTorch, YOLO, RAG</text></g>
 </g>
 <text x="604" y="228" font-size="28" font-weight="700" fill="#e6edf3" textLength="290" lengthAdjust="spacingAndGlyphs">pipelines that check it</text>
 <g>

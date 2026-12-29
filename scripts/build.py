@@ -16,13 +16,13 @@ THEMES = {
     "dark": {
         "text": "#e6edf3", "muted": "#9198a1", "line": "#3d444d", "card": "#151b23", "on_accent": "#0d1117",
         "accents": ["#56d4c0", "#ffb454", "#8ab4ff"],
-        "projects": ["#56d4c0", "#ffb454", "#8ab4ff", "#f78fb3", "#b99aff", "#8ddb8c", "#ff9e80", "#c9d17a"],
+        "projects": ["#56d4c0", "#ffb454", "#8ab4ff", "#f78fb3", "#b99aff", "#8ddb8c", "#ff9e80"],
         "ground": "#1c232c", "bars": ["#0e5a50", "#138572", "#26b39b", "#56d4c0"],
     },
     "light": {
         "text": "#1f2328", "muted": "#59636e", "line": "#d1d9e0", "card": "#f6f8fa", "on_accent": "#ffffff",
         "accents": ["#0f766e", "#a15c00", "#2558c4"],
-        "projects": ["#0f766e", "#a15c00", "#2558c4", "#b3245f", "#6b3fd4", "#1a7f37", "#c0461f", "#6b6a00"],
+        "projects": ["#0f766e", "#a15c00", "#2558c4", "#b3245f", "#6b3fd4", "#1a7f37", "#c0461f"],
         "ground": "#e8edf2", "bars": ["#a7e3d8", "#5cc4b2", "#1f9c89", "#0f766e"],
     },
 }
@@ -60,7 +60,7 @@ def header(theme):
         detection(30, 50, 636, 92, "computer science student", a, theme, .1),
         f'<text x="32" y="228" font-size="28" fill="{theme["muted"]}" textLength="76">I build</text>',
         word(140, 228, 28, "web apps", 122), detection(126, 194, 150, 50, "React, Node.js, MongoDB", b, theme, .9),
-        word(346, 228, 28, "practical AI", 150), detection(332, 194, 178, 50, "PyTorch, YOLO, scikit-learn", c, theme, 1.3),
+        word(346, 228, 28, "practical AI", 150), detection(332, 194, 178, 50, "PyTorch, YOLO, RAG", c, theme, 1.3),
         word(604, 228, 28, "pipelines that check it", 290), detection(590, 194, 318, 50, "Docker, GitHub Actions, Jenkins", a, theme, 1.7),
         f'<rect x="0" y="20" width="3" height="236" fill="{a}" class="scan"/>',
     ])
@@ -82,12 +82,11 @@ PROJECTS = {
     "SimplyAid": ["JavaScript", "React", "Node.js, Express", "MongoDB", "Forecasting"],
     "SkillSkirmish": ["JavaScript", "React", "Node.js, Express", "MongoDB", "WebAssembly", "Docker", "GitHub Actions"],
     "Game-portal": ["JavaScript", "React", "Three.js", "Node.js, Express", "MongoDB"],
-    "nlpproj": ["Python", "PyTorch and YOLO", "scikit-learn", "Transformers, LoRA"],
     "DevopsProj": ["JavaScript", "React", "Node.js, Express", "Docker", "GitHub Actions"],
     "Jenkins": ["Java", "Jenkins", "Docker", "GitHub Actions"],
 }
 LEFT = ["JavaScript", "React", "Three.js", "Node.js, Express", "MongoDB", "PostgreSQL", "WebAssembly", "Java"]
-RIGHT = ["Python", "PyTorch and YOLO", "scikit-learn", "Transformers, LoRA", "Search, RAG", "Forecasting", "FastAPI", "Docker", "GitHub Actions", "Jenkins"]
+RIGHT = ["Python", "PyTorch and YOLO", "Search, RAG", "Forecasting", "FastAPI", "Docker", "GitHub Actions", "Jenkins"]
 LABELS = {"PyTorch and YOLO": "PyTorch"}
 
 
@@ -131,11 +130,11 @@ CARDS = {
     "SimplyAid": ["Keeps workplace first aid kits", "stocked and in date, and works out", "what to order, and when."],
     "SkillSkirmish": ["Coding rooms and battles, built as a", "team. My part: the IDE that runs", "whole projects in the browser."],
     "Game-portal": ["Logic games in 2D and 3D, bots to", "beat, and a leaderboard that", "replays every game it's sent."],
-    "nlpproj": ["Why my 100% score was wrong, and", "how five models really do on", "1,000 unseen reviews."],
+    "DevopsProj": ["Shows how healthy any public", "GitHub project's builds are, from", "its real GitHub Actions runs."],
 }
 TAGS = {
     "Viva": "Python · FastAPI · PostgreSQL", "Neural-Vision": "Python · YOLO · OpenCV", "SimplyAid": "React · Node.js · MongoDB",
-    "SkillSkirmish": "React · Docker · WebAssembly", "Game-portal": "React · Three.js · Node.js", "nlpproj": "Python · PyTorch · scikit-learn",
+    "SkillSkirmish": "React · Docker · WebAssembly", "Game-portal": "React · Three.js · Node.js", "DevopsProj": "React · Express · Docker",
 }
 
 
@@ -198,17 +197,18 @@ def draw_games(t, color):
     return "\n".join(out)
 
 
-def draw_scores(t, color):
-    """The accuracies from the project's README. The dashed bar is the 100% that wasn't real."""
-    out = [f'<rect x="330" y="38" width="16" height="96" rx="3" fill="none" stroke="{t["accents"][1]}" stroke-width="2" stroke-dasharray="4 4"/>',
-           f'<path d="M325 100l26-26" stroke="{t["accents"][1]}" stroke-width="3" stroke-linecap="round"/>']
-    for i, accuracy in enumerate((85.8, 88.3, 89.4, 90.0, 94.1)):
-        tall = accuracy * .96
-        out.append(f'<rect class="tall" style="animation-delay:{i * .1:.1f}s" x="{354 + i * 19}" y="{134 - tall:.1f}" width="14" height="{tall:.1f}" rx="3" fill="{color}"/>')
-    return "\n".join([*out, f'<path d="M326 135h124" stroke="{t["line"]}" stroke-width="2"/>'])
+def draw_runs(t, color):
+    """Builds in a row: two fail, then it's fixed."""
+    out = []
+    for i in range(20):
+        x, y, failed = 328 + i % 5 * 24, 42 + i // 5 * 24, i in (7, 8)
+        out.append(f'<rect class="pop" style="animation-delay:{i * .05:.2f}s" x="{x}" y="{y}" width="18" height="18" rx="4" fill="{t["accents"][1] if failed else color}"/>')
+        if failed:
+            out.append(f'<path d="M{x + 6} {y + 6}l6 6m0-6l-6 6" stroke="{t["on_accent"]}" stroke-width="2.5" stroke-linecap="round"/>')
+    return "\n".join(out)
 
 
-DRAWINGS = {"Viva": draw_viva, "Neural-Vision": draw_vision, "SimplyAid": draw_aid, "SkillSkirmish": draw_ide, "Game-portal": draw_games, "nlpproj": draw_scores}
+DRAWINGS = {"Viva": draw_viva, "Neural-Vision": draw_vision, "SimplyAid": draw_aid, "SkillSkirmish": draw_ide, "Game-portal": draw_games, "DevopsProj": draw_runs}
 
 
 def card(theme, project):
@@ -221,16 +221,14 @@ def card(theme, project):
         DRAWINGS[project](theme, color),
     ])
     css = """
-.grow, .tall, .rise, .pop { transform-box: fill-box; }
+.grow, .rise, .pop { transform-box: fill-box; }
 .grow { transform-origin: left; animation: grow .8s ease-out backwards; }
-.tall { transform-origin: bottom; animation: tall .6s ease-out backwards; }
 .rise { animation: rise .5s ease-out backwards; }
 .pop { transform-origin: center; animation: pop .4s .8s ease-out backwards; }
 .draw { stroke-dasharray: 100; animation: draw 1.6s ease-out backwards; }
 .blink { animation: blink 3s ease-in-out infinite; }
 .caret { animation: caret 1s steps(2, jump-none) infinite; }
 @keyframes grow { from { transform: scaleX(0); } }
-@keyframes tall { from { transform: scaleY(0); } }
 @keyframes rise { from { transform: translateY(-16px); opacity: 0; } }
 @keyframes pop { from { transform: scale(0); } }
 @keyframes draw { from { stroke-dashoffset: 100; } }

@@ -13,7 +13,7 @@ I'm a B.Tech computer science student in India. I like projects where a wrong an
   <a href="https://github.com/RudQual/SimplyAid"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-simplyaid-dark.svg"><img src="images/card-simplyaid-light.svg" width="49%" alt="SimplyAid: Keeps workplace first aid kits stocked and in date, and works out what to order, and when."></picture></a>
   <a href="https://github.com/PrathamAgarwal1/SkillSkirmish"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-skillskirmish-dark.svg"><img src="images/card-skillskirmish-light.svg" width="49%" alt="SkillSkirmish: Coding rooms and battles, built as a team. My part: the IDE that runs whole projects in the browser."></picture></a>
   <a href="https://github.com/RudQual/Game-portal"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-game-portal-dark.svg"><img src="images/card-game-portal-light.svg" width="49%" alt="Game-portal: Logic games in 2D and 3D, bots to beat, and a leaderboard that replays every game it's sent."></picture></a>
-  <a href="https://github.com/RudQual/nlpproj"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-nlpproj-dark.svg"><img src="images/card-nlpproj-light.svg" width="49%" alt="nlpproj: Why my 100% score was wrong, and how five models really do on 1,000 unseen reviews."></picture></a>
+  <a href="https://github.com/RudQual/DevopsProj"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-devopsproj-dark.svg"><img src="images/card-devopsproj-light.svg" width="49%" alt="DevopsProj: Shows how healthy any public GitHub project's builds are, from its real GitHub Actions runs."></picture></a>
 </p>
 
 ## Skills, and where to check them

@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 420" width="940" height="420" role="img" aria-label="188 contributions on 52 days in the last year, drawn as a city" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
-<title>188 contributions on 52 days in the last year, drawn as a city</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 420" width="940" height="420" role="img" aria-label="191 contributions on 52 days in the last year, drawn as a city" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<title>191 contributions on 52 days in the last year, drawn as a city</title>
 <style>
 .rise { animation: rise .6s ease-out backwards; }
 @keyframes rise { from { transform: translateY(14px); opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
-<text x="620" y="60" font-size="44" font-weight="800" fill="#1f2328">188</text><text x="620" y="86" font-size="17" fill="#59636e">contributions in the last year</text><text x="620" y="112" font-size="17" fill="#59636e">on 52 days</text>
+<text x="620" y="60" font-size="44" font-weight="800" fill="#1f2328">191</text><text x="620" y="86" font-size="17" fill="#59636e">contributions in the last year</text><text x="620" y="112" font-size="17" fill="#59636e">on 52 days</text>
 <path d="M121 83.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M134 88.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M108 88.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
@@ -355,13 +355,13 @@
 <path d="M693 343.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M667 343.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M641 343.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
-<g class="rise" style="animation-delay:1.04s"><title>42 on 28 Dec 2026</title><path d="M771 273.0l13 5v80.0l-13 -5z" fill="#094944"/><path d="M797 273.0l-13 5v80.0l13 -5z" fill="#0c5e58"/><path d="M784 268.0l13 5l-13 5l-13 -5z" fill="#0f766e"/></g>
+<g class="rise" style="animation-delay:1.04s"><title>43 on 28 Dec 2026</title><path d="M771 273.0l13 5v80.0l-13 -5z" fill="#094944"/><path d="M797 273.0l-13 5v80.0l13 -5z" fill="#0c5e58"/><path d="M784 268.0l13 5l-13 5l-13 -5z" fill="#0f766e"/></g>
 <path d="M758 348.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M732 348.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M706 348.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M680 348.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M654 348.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
-<g class="rise" style="animation-delay:1.04s"><title>21 on 29 Dec 2026</title><path d="M758 299.6l13 5v58.4l-13 -5z" fill="#094944"/><path d="M784 299.6l-13 5v58.4l13 -5z" fill="#0c5e58"/><path d="M771 294.6l13 5l-13 5l-13 -5z" fill="#0f766e"/></g>
+<g class="rise" style="animation-delay:1.04s"><title>23 on 29 Dec 2026</title><path d="M758 294.8l13 5v63.2l-13 -5z" fill="#094944"/><path d="M784 294.8l-13 5v63.2l13 -5z" fill="#0c5e58"/><path d="M771 289.8l13 5l-13 5l-13 -5z" fill="#0f766e"/></g>
 <path d="M745 353.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M719 353.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M693 353.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>

@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 420" width="940" height="420" role="img" aria-label="213 contributions on 53 days in the last year, drawn as a city" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
-<title>213 contributions on 53 days in the last year, drawn as a city</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 420" width="940" height="420" role="img" aria-label="268 contributions on 54 days in the last year, drawn as a city" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<title>268 contributions on 54 days in the last year, drawn as a city</title>
 <style>
 .rise { animation: rise .6s ease-out backwards; }
 @keyframes rise { from { transform: translateY(14px); opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
-<text x="620" y="60" font-size="44" font-weight="800" fill="#1f2328">213</text><text x="620" y="86" font-size="17" fill="#59636e">contributions in the last year</text><text x="620" y="112" font-size="17" fill="#59636e">on 53 days</text>
+<text x="620" y="60" font-size="44" font-weight="800" fill="#1f2328">268</text><text x="620" y="86" font-size="17" fill="#59636e">contributions in the last year</text><text x="620" y="112" font-size="17" fill="#59636e">on 54 days</text>
 <path d="M121 83.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M134 88.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M108 88.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
@@ -33,7 +33,7 @@
 <path d="M95 113.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M69 113.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M43 113.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
-<g class="rise" style="animation-delay:0.14s"><title>7 on 15 Feb 2026</title><path d="M199 98.2l13 5v24.8l-13 -5z" fill="#136155"/><path d="M225 98.2l-13 5v24.8l13 -5z" fill="#197d6e"/><path d="M212 93.2l13 5l-13 5l-13 -5z" fill="#1f9c89"/></g>
+<g class="rise" style="animation-delay:0.14s"><title>7 on 15 Feb 2026</title><path d="M199 98.2l13 5v24.8l-13 -5z" fill="#397a6e"/><path d="M225 98.2l-13 5v24.8l13 -5z" fill="#4a9d8e"/><path d="M212 93.2l13 5l-13 5l-13 -5z" fill="#5cc4b2"/></g>
 <path d="M186 118.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M160 118.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M134 118.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
@@ -122,7 +122,7 @@
 <path d="M316 178.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M290 178.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M264 178.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
-<g class="rise" style="animation-delay:0.28s"><title>7 on 10 Apr 2026</title><path d="M225 158.2l13 5v24.8l-13 -5z" fill="#136155"/><path d="M251 158.2l-13 5v24.8l13 -5z" fill="#197d6e"/><path d="M238 153.2l13 5l-13 5l-13 -5z" fill="#1f9c89"/></g>
+<g class="rise" style="animation-delay:0.28s"><title>7 on 10 Apr 2026</title><path d="M225 158.2l13 5v24.8l-13 -5z" fill="#397a6e"/><path d="M251 158.2l-13 5v24.8l13 -5z" fill="#4a9d8e"/><path d="M238 153.2l13 5l-13 5l-13 -5z" fill="#5cc4b2"/></g>
 <path d="M212 178.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M381 183.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M355 183.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
@@ -138,9 +138,9 @@
 <path d="M290 188.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M264 188.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M238 188.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
-<g class="rise" style="animation-delay:0.44s"><title>3 on 31 May 2026</title><path d="M394 182.8l13 5v15.2l-13 -5z" fill="#397a6e"/><path d="M420 182.8l-13 5v15.2l13 -5z" fill="#4a9d8e"/><path d="M407 177.8l13 5l-13 5l-13 -5z" fill="#5cc4b2"/></g>
+<g class="rise" style="animation-delay:0.44s"><title>3 on 31 May 2026</title><path d="M394 182.8l13 5v15.2l-13 -5z" fill="#688d86"/><path d="M420 182.8l-13 5v15.2l13 -5z" fill="#86b6ad"/><path d="M407 177.8l13 5l-13 5l-13 -5z" fill="#a7e3d8"/></g>
 <path d="M381 193.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
-<g class="rise" style="animation-delay:0.40s"><title>3 on 19 May 2026</title><path d="M342 182.8l13 5v15.2l-13 -5z" fill="#397a6e"/><path d="M368 182.8l-13 5v15.2l13 -5z" fill="#4a9d8e"/><path d="M355 177.8l13 5l-13 5l-13 -5z" fill="#5cc4b2"/></g>
+<g class="rise" style="animation-delay:0.40s"><title>3 on 19 May 2026</title><path d="M342 182.8l13 5v15.2l-13 -5z" fill="#688d86"/><path d="M368 182.8l-13 5v15.2l13 -5z" fill="#86b6ad"/><path d="M355 177.8l13 5l-13 5l-13 -5z" fill="#a7e3d8"/></g>
 <path d="M329 193.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M303 193.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M277 193.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
@@ -159,7 +159,7 @@
 <path d="M329 203.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <g class="rise" style="animation-delay:0.38s"><title>1 on 15 May 2026</title><path d="M290 197.6l13 5v10.4l-13 -5z" fill="#688d86"/><path d="M316 197.6l-13 5v10.4l13 -5z" fill="#86b6ad"/><path d="M303 192.6l13 5l-13 5l-13 -5z" fill="#a7e3d8"/></g>
 <path d="M277 203.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
-<g class="rise" style="animation-delay:0.50s"><title>7 on 21 Jun 2026</title><path d="M433 188.2l13 5v24.8l-13 -5z" fill="#136155"/><path d="M459 188.2l-13 5v24.8l13 -5z" fill="#197d6e"/><path d="M446 183.2l13 5l-13 5l-13 -5z" fill="#1f9c89"/></g>
+<g class="rise" style="animation-delay:0.50s"><title>7 on 21 Jun 2026</title><path d="M433 188.2l13 5v24.8l-13 -5z" fill="#397a6e"/><path d="M459 188.2l-13 5v24.8l13 -5z" fill="#4a9d8e"/><path d="M446 183.2l13 5l-13 5l-13 -5z" fill="#5cc4b2"/></g>
 <path d="M420 208.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M394 208.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M368 208.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
@@ -171,7 +171,7 @@
 <path d="M407 213.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M381 213.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M355 213.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
-<g class="rise" style="animation-delay:0.42s"><title>9 on 29 May 2026</title><path d="M316 188.4l13 5v29.6l-13 -5z" fill="#094944"/><path d="M342 188.4l-13 5v29.6l13 -5z" fill="#0c5e58"/><path d="M329 183.4l13 5l-13 5l-13 -5z" fill="#0f766e"/></g>
+<g class="rise" style="animation-delay:0.42s"><title>9 on 29 May 2026</title><path d="M316 188.4l13 5v29.6l-13 -5z" fill="#136155"/><path d="M342 188.4l-13 5v29.6l13 -5z" fill="#197d6e"/><path d="M329 183.4l13 5l-13 5l-13 -5z" fill="#1f9c89"/></g>
 <path d="M303 213.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M472 218.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M446 218.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
@@ -189,7 +189,7 @@
 <path d="M329 223.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M498 228.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M472 228.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
-<g class="rise" style="animation-delay:0.54s"><title>3 on 07 Jul 2026</title><path d="M433 217.8l13 5v15.2l-13 -5z" fill="#397a6e"/><path d="M459 217.8l-13 5v15.2l13 -5z" fill="#4a9d8e"/><path d="M446 212.8l13 5l-13 5l-13 -5z" fill="#5cc4b2"/></g>
+<g class="rise" style="animation-delay:0.54s"><title>3 on 07 Jul 2026</title><path d="M433 217.8l13 5v15.2l-13 -5z" fill="#688d86"/><path d="M459 217.8l-13 5v15.2l13 -5z" fill="#86b6ad"/><path d="M446 212.8l13 5l-13 5l-13 -5z" fill="#a7e3d8"/></g>
 <path d="M420 228.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M394 228.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M368 228.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
@@ -204,10 +204,10 @@
 <path d="M524 238.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M498 238.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M472 238.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
-<g class="rise" style="animation-delay:0.56s"><title>10 on 15 Jul 2026</title><path d="M433 211.0l13 5v32.0l-13 -5z" fill="#094944"/><path d="M459 211.0l-13 5v32.0l13 -5z" fill="#0c5e58"/><path d="M446 206.0l13 5l-13 5l-13 -5z" fill="#0f766e"/></g>
+<g class="rise" style="animation-delay:0.56s"><title>10 on 15 Jul 2026</title><path d="M433 211.0l13 5v32.0l-13 -5z" fill="#136155"/><path d="M459 211.0l-13 5v32.0l13 -5z" fill="#197d6e"/><path d="M446 206.0l13 5l-13 5l-13 -5z" fill="#1f9c89"/></g>
 <path d="M420 238.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <g class="rise" style="animation-delay:0.52s"><title>5 on 03 Jul 2026</title><path d="M381 223.0l13 5v20.0l-13 -5z" fill="#397a6e"/><path d="M407 223.0l-13 5v20.0l13 -5z" fill="#4a9d8e"/><path d="M394 218.0l13 5l-13 5l-13 -5z" fill="#5cc4b2"/></g>
-<g class="rise" style="animation-delay:0.50s"><title>3 on 27 Jun 2026</title><path d="M355 227.8l13 5v15.2l-13 -5z" fill="#397a6e"/><path d="M381 227.8l-13 5v15.2l13 -5z" fill="#4a9d8e"/><path d="M368 222.8l13 5l-13 5l-13 -5z" fill="#5cc4b2"/></g>
+<g class="rise" style="animation-delay:0.50s"><title>3 on 27 Jun 2026</title><path d="M355 227.8l13 5v15.2l-13 -5z" fill="#688d86"/><path d="M381 227.8l-13 5v15.2l13 -5z" fill="#86b6ad"/><path d="M368 222.8l13 5l-13 5l-13 -5z" fill="#a7e3d8"/></g>
 <path d="M537 243.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M511 243.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M485 243.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
@@ -235,7 +235,7 @@
 <path d="M498 258.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M472 258.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M446 258.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
-<g class="rise" style="animation-delay:0.58s"><title>3 on 25 Jul 2026</title><path d="M407 247.8l13 5v15.2l-13 -5z" fill="#397a6e"/><path d="M433 247.8l-13 5v15.2l13 -5z" fill="#4a9d8e"/><path d="M420 242.8l13 5l-13 5l-13 -5z" fill="#5cc4b2"/></g>
+<g class="rise" style="animation-delay:0.58s"><title>3 on 25 Jul 2026</title><path d="M407 247.8l13 5v15.2l-13 -5z" fill="#688d86"/><path d="M433 247.8l-13 5v15.2l13 -5z" fill="#86b6ad"/><path d="M420 242.8l13 5l-13 5l-13 -5z" fill="#a7e3d8"/></g>
 <path d="M589 263.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M563 263.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M537 263.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
@@ -355,21 +355,22 @@
 <path d="M693 343.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M667 343.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M641 343.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
-<g class="rise" style="animation-delay:1.04s"><title>43 on 28 Dec 2026</title><path d="M771 273.0l13 5v80.0l-13 -5z" fill="#094944"/><path d="M797 273.0l-13 5v80.0l13 -5z" fill="#0c5e58"/><path d="M784 268.0l13 5l-13 5l-13 -5z" fill="#0f766e"/></g>
+<g class="rise" style="animation-delay:1.04s"><title>82 on 28 Dec 2026</title><path d="M771 273.0l13 5v80.0l-13 -5z" fill="#094944"/><path d="M797 273.0l-13 5v80.0l13 -5z" fill="#0c5e58"/><path d="M784 268.0l13 5l-13 5l-13 -5z" fill="#0f766e"/></g>
 <path d="M758 348.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M732 348.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M706 348.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M680 348.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M654 348.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
-<g class="rise" style="animation-delay:1.04s"><title>38 on 29 Dec 2026</title><path d="M758 278.0l13 5v80.0l-13 -5z" fill="#094944"/><path d="M784 278.0l-13 5v80.0l13 -5z" fill="#0c5e58"/><path d="M771 273.0l13 5l-13 5l-13 -5z" fill="#0f766e"/></g>
+<g class="rise" style="animation-delay:1.04s"><title>53 on 29 Dec 2026</title><path d="M758 278.0l13 5v80.0l-13 -5z" fill="#094944"/><path d="M784 278.0l-13 5v80.0l13 -5z" fill="#0c5e58"/><path d="M771 273.0l13 5l-13 5l-13 -5z" fill="#0f766e"/></g>
 <path d="M745 353.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M719 353.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M693 353.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M667 353.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
-<g class="rise" style="animation-delay:1.04s"><title>7 on 30 Dec 2026</title><path d="M745 338.2l13 5v24.8l-13 -5z" fill="#136155"/><path d="M771 338.2l-13 5v24.8l13 -5z" fill="#197d6e"/><path d="M758 333.2l13 5l-13 5l-13 -5z" fill="#1f9c89"/></g>
+<g class="rise" style="animation-delay:1.04s"><title>7 on 30 Dec 2026</title><path d="M745 338.2l13 5v24.8l-13 -5z" fill="#397a6e"/><path d="M771 338.2l-13 5v24.8l13 -5z" fill="#4a9d8e"/><path d="M758 333.2l13 5l-13 5l-13 -5z" fill="#5cc4b2"/></g>
 <path d="M732 358.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M706 358.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M680 358.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
+<g class="rise" style="animation-delay:1.04s"><title>1 on 31 Dec 2026</title><path d="M732 357.6l13 5v10.4l-13 -5z" fill="#688d86"/><path d="M758 357.6l-13 5v10.4l13 -5z" fill="#86b6ad"/><path d="M745 352.6l13 5l-13 5l-13 -5z" fill="#a7e3d8"/></g>
 <path d="M719 363.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M693 363.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
 <path d="M706 368.0l13 5l-13 5l-13 -5z" fill="#e8edf2"/>
